@@ -1,0 +1,95 @@
+.input-group {
+
+    &-text {
+        border: none;
+    }
+
+    & > .form-control {
+        border: none;
+        font-size: 1.6rem;
+    }
+}
+
+.form-control {
+    display: block;
+    padding: 6px 12px;
+    font-size: 1.6rem;
+    line-height: 1.4;
+    margin-top: 5px;
+    height: 34px;
+    //  appearance: auto; /* 保留預設樣式 */
+    // -webkit-appearance: auto;
+    // -moz-appearance: auto;
+
+}
+select.form-control {
+    background: url("../images/icon-down.svg") no-repeat right 10px center;
+    background-size: 1rem;
+    padding-right: 2.5rem;
+    /* 避免文字蓋到箭頭 */
+}
+// 下拉選單
+.form-select,
+input {
+    padding: 10px 12px;
+    font-size: $f-15;
+}
+
+.form-item {
+    label {
+        margin-bottom: 5px;
+        .point {
+            color: red;
+        }
+    }
+    .name_text {
+        background-color: transparent;
+    }
+    // 瀏覽器內部專用的私有 selector
+    input:-webkit-autofill {
+        box-shadow: 0 0 0 1000px #ffffff inset !important;
+        /* 改背景 */
+        -webkit-text-fill-color: $middle-grey-color !important;
+        /* 改字體顏色 */
+        transition: background-color 5000s ease-in-out 0s;
+        /* 防止閃爍 */
+    }
+
+}
+input,
+select.form-select, textarea {
+    font-size: $f-14;
+    color: $middle-grey-color;
+    border: 1px solid $light-grey-color;
+    border-radius: 3px;
+    outline: none;
+    box-shadow: none;
+    
+}
+.form-select {
+    &:active,
+    &:focus,
+    &:focus-visible {
+        box-shadow: none;
+        border-color: #cccccc;
+    }
+}
+
+// 核取方塊
+.form-check {
+    margin-right: 10px;
+    .form-check-input:focus {
+        box-shadow: none;
+    }
+    .form-check-input[type=radio] {
+        background: url("../images/icon_check_off.png") no-repeat center center;
+        border-color: transparent;
+    }
+    .form-check-input:checked[type=radio] {
+        background: url("../images/icon_check_on.png") no-repeat center center;
+        border-color: transparent;
+    }
+    label {
+        margin-left: 5px;
+    }
+}

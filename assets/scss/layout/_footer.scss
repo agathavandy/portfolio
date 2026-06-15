@@ -1,0 +1,213 @@
+.footer_area {
+    position: relative;
+    // border: 1px solid red;
+    // flex-direction: row;
+    width: 100%;
+    background-color: #E9E9E9;
+    .page-width {
+        display: flex;
+        height: 252px;
+        align-items: center;
+        .top_box {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            align-items: start;
+            // border: 1px solid blue;
+            // logo、聯絡資料、map放一起
+            .both {
+                // border: 1px solid green;
+                display: flex;
+                // background-color: green;
+                height: 100%;
+                flex: 1 1 50%;
+                /* 大螢幕兩欄各佔一半 */
+                min-width: 420px;
+                .foote_left {
+                    display: flex;
+                    width: auto;
+                    flex-direction: column;
+
+                    .logo_area {
+                        display: flex;
+                        width: 220px;
+                        height: auto;
+                        padding-top: 20px;
+
+                    }
+                    .contact_area {
+                        display: flex;
+                        flex-direction: column;
+                        margin-top: 20px;
+                        // border: 1px solid red;
+                    }
+                    .social_area{
+                        display: flex;
+                        align-items: center;
+                        .social_item{
+                            display: flex;
+                            width:30px;
+                            height:30px;
+                            &.ig{
+                                margin-left: 10px;
+                            }
+                        }
+                    }
+                }
+                .map_area {
+                    width: calc(50% - 40px);
+                    display: flex;
+                    min-width: 380px;
+                    margin: 0 20px;
+                    img {
+                        width: 100%;
+                    }
+                    // width: 30%;
+                }
+            }
+
+            .footer_menu {
+                flex: 1 1 calc(48% - 20px);
+                flex-wrap: wrap;
+                display: flex;
+                min-width: 420px;
+                justify-content: flex-end;
+                margin-left: 20px;
+                li {
+                    display: flex;
+                    flex-direction: column;
+                    flex: 1 1 16.6%;
+                    a {
+                        &:hover {
+                            transition: all 0.3s;
+                            color: $primary-color;
+                        }
+                    }
+
+                    .dropdown-toggle::after {
+                        display: inline-block;
+                        margin-left: 0.255em;
+                        vertical-align: 0.255em;
+                        content: "";
+                        border-top: 0.3em solid;
+                        border-right: 0.3em solid transparent;
+                        border-bottom: 0;
+                        border-left: 0.3em solid transparent;
+                    }
+
+                    .dropdown-menu {
+                        position: static;
+                        display: flex;
+                        flex-direction: column;
+                        font-size: $f-15;
+                        background-color: transparent;
+                        border: 0;
+                        li {
+                            .dropdown-item {
+                                font-size: $f-15;
+                                padding: 0.25rem 0;
+                                transition: all 0.3s;
+                                &:hover {
+                                    color: $primary-color;
+                                }
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+
+    }
+
+}
+
+.copyright_area {
+    width: 100%;
+    background-color: #393939;
+    padding: 15px 10px;
+    color: white;
+    text-align: center;
+    font-size: $f-15;
+}
+
+//尺寸
+//1400
+@include xl-1430-width() {
+    .footer_area {
+        .page-width {
+            height: auto;
+            padding: 20px;
+            .top_box {
+                .both {
+                    flex: 1 1 100%;
+                    margin-bottom: 20px;
+                    /* 這行才是關鍵：讓它一整列 */
+                }
+                .footer_menu {
+                    flex: 1 1 100%;
+                    margin-left: 0;
+                    /* 下一列 */
+                    justify-content: center;
+                    /* 小螢幕通常靠左排列比較自然 */
+                }
+            }
+
+        }
+    }
+}
+@include md-780-width() {
+    .footer_area {
+        .page-width {
+            .top_box {
+                .both {
+                    flex-wrap: wrap;
+                    .foote_left {
+                        width: 100%;
+                        margin-bottom: 20px;
+                    }
+                    .map_area {
+                        margin: 0;
+                    }
+
+                }
+            }
+
+        }
+    }
+}
+
+@include sm-width() {
+    .footer_area {
+        .page-width {
+            .top_box {
+                .both {
+                    min-width: auto;
+                    .foote_left {
+                        .logo_area {
+                            width: 55%;
+                            min-width: 190px;
+                        }
+                    }
+                    .map_area {
+                        min-width: 298px;
+                        width:100%;
+                    }
+                }
+                .footer_menu {
+                    min-width: auto;
+                    li {
+                        flex: 1 1 33.3%;
+                        margin-top: 20px;
+                        .dropdown-menu {
+                            li {
+                                margin-top: 0;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}

@@ -1,0 +1,55 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 5vw;
+    background: rgba(255,255,255,0.96);
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #222;
+    display: flex;
+    width: 135px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 22px;
+    font-size: 16px;
+    a {
+        color: #444;
+        transition: color 0.3s;
+        &:hover {
+            color: #000;
+        }
+    }
+}
+
+
+/* 漢堡按鈕 */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    z-index: 999;
+    span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: #222;
+        transition: 0.3s;
+    }
+}

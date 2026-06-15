@@ -1,0 +1,122 @@
+// 一進網站的pop影音區
+.popWin {
+    position: fixed;
+    inset: 0; // 等同 left:0; top:0; width:100%; height:100%;
+    // left: 0;
+    // top: 0;
+    z-index: 99999999;
+    // width: 100%;
+    // height: 100vh;
+    // height: 100%;
+    font-size: 15px;
+    line-height: 1.8;
+    box-sizing: border-box;
+    transition: all 0.7s;
+    -webkit-transition: all 0.7s;
+    -o-transition: all 0.7s;
+    -moz-transition: all 0.7s;
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none; // 🔑 透明時不攔滑鼠
+    opacity: 0;
+    z-index: 99999999;
+    &.is-open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto; // 🔑 顯示時才接收點擊
+        .inner_box {
+            opacity: 1;
+
+        }
+    }
+
+    .mask {
+        position: absolute;
+        inset: 0; // 等同 left:0; top:0; width:100%; height:100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        transition: all 0.7s;
+        -webkit-transition: all 0.7s;
+        -o-transition: all 0.7s;
+        -moz-transition: all 0.7s;
+        opacity: 0;
+        &.is-open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            .inner_box {
+                opacity: 1;
+
+            }
+        }
+
+    }
+    .inner_box {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        -webkit-transform: translate(-50%, -50%);
+        -moz-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+        -o-transform: translate(-50%, -50%);
+        width: 80%;
+        // height:800px;
+        height: 86%;
+        // max-width:80%;
+        // max-height: 85vh;
+        .close_btn {
+            position: absolute;
+            right: -21px;
+            top: -21px;
+            z-index: 1;
+            width: 42px;
+            height: 42px;
+            cursor: pointer;
+            background-color: rgba(0, 0, 0, 0.7);
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+            border-radius: 50%;
+            &::before {
+                content: "";
+                position: absolute;
+                left: 9px;
+                top: 21px;
+                width: 25px;
+                height: 2px;
+                background-color: $primary-color;
+                -webkit-transform: rotate(45deg);
+                -moz-transform: rotate(45deg);
+                -ms-transform: rotate(45deg);
+                -o-transform: rotate(45deg);
+                transform: rotate(45deg);
+            }
+            &::after {
+                content: "";
+                position: absolute;
+                left: 9px;
+                top: 21px;
+                width: 25px;
+                height: 2px;
+                background-color: $primary-color;
+                -webkit-transform: rotate(-45deg);
+                -moz-transform: rotate(-45deg);
+                -ms-transform: rotate(-45deg);
+                -o-transform: rotate(-45deg);
+                transform: rotate(-45deg);
+            }
+        }
+        .popContent {
+            position: relative;
+            width: 100%;
+            height: -webkit-fill-available;
+            .video_box {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}

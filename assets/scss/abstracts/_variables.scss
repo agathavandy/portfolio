@@ -1,0 +1,155 @@
+// 變數
+$header-h: 5.625rem;
+$menu-h: 4.375rem;
+$menu-w: 300px;
+$menu-help-h: 2.8125rem;
+$level-2-h: 3.125rem;
+$level-2-h: 4rem;
+$base: 0.5rem;
+$mrk-base: $base;
+$p-base: 1rem;
+$rounded-lg: 0.625rem; //10px
+
+// Breakpoints
+$xs: 380px;
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1200px;
+$xxl: 1400px;
+$xxxl: 1600px;
+
+/*blue*/
+$blue: #3879ab;
+$teal: #48a0c7;
+$nav-active: #01628d;
+
+/*green*/
+// $primary: #36a192;
+$green: #4caf94;
+
+/*red*/
+$red: #f22929;
+$pink: #d24c71;
+$red-purple: #db75a8;
+
+/*orange*/
+$orange: #fc7c5d;
+
+/*yellow*/
+$yellow-light: #fbdfa0;
+
+/*purple*/
+$purple: #667cb7;
+
+/*grey*/
+$dark: #1f1f1f;
+$grey-dark: #4e4e4e;
+$grey: #8d8d8d;
+$light-grey: #dddddd;
+
+/*black*/
+$black: #000000;
+/*black*/
+$white: #FFFFFF;
+
+// Body
+$body: #575757;
+$body-bg: #f2fcff;
+// Breadcrumb
+$breadcrumb: #888888;
+
+/* Striped, border */
+$striped: #f6f6f6;
+$border: #dee2e6;
+
+// Form
+$form-border: #c2c2c2;
+$placeholder: #6c757d;
+$disabled: #e9e9e9;
+
+// Gradient
+// $gradient-green: linear-gradient(#33b8a6, #279788);
+// $gradient-green-light: linear-gradient(to bottom, #5fc8c8, #2ca5a1);
+// $gradient-blue: linear-gradient(to bottom, #4592cc, #3879ab);
+// $gradient-blue-light: linear-gradient(to bottom, #7eb4de, #5e99c7);
+// $gradient-blue-light-h: linear-gradient(to bottom, darken(#7eb4de, 5%), darken(#5e99c7, 5%));
+// $gradient-orange: linear-gradient(to bottom, #f6c374, #ff7c19);
+// $gradient-grey: linear-gradient(to bottom, #b1b1b1, #9c9b9b);
+// $gradient-grey-light: linear-gradient(to bottom, #fcfcfc, #eeeeee);
+// $gradient-grey-light-h: linear-gradient(to bottom, darken(#fcfcfc, 5%), darken(#eeeeee, 5%));
+// $gradient-navy: linear-gradient(#1e5994, #0b3b72);
+// $gradient-green-h: linear-gradient(darken(#33b8a6, 5%), darken(#279788, 5%));
+// $gradient-blue-h: linear-gradient(darken(#6f99d6, 5%), darken(#184a94, 5%));
+// $gradient-orange-h: linear-gradient(darken(#fea948, 5%), darken(#ed6800, 5%));
+// $gradient-grey-h: linear-gradient(darken(#b1b1b1, 5%), darken(#888888, 5%));
+// $gradient-white: linear-gradient(to bottom, #fcfcfc, #e4f1ed);
+// $gradient-white-h: linear-gradient(to bottom, darken(#fcfcfc, 5%), darken(#e4f1ed, 5%));
+
+//查詢、清除、取消按鈕
+// $gradient-green-blue: linear-gradient(40deg, #369da1, #2c89b2);
+// $gradient-green-blue-h: linear-gradient(40deg, #49b7bb, #3c9ac2);
+// $gradient-orange-red: linear-gradient(40deg, #ff9d47, #ff5a5a);
+// $gradient-orange-red-h: linear-gradient(40deg, #fdad66, #ff6b6b);
+// $gradient-grey-dark: linear-gradient(40deg, #b1b1b1, #888888);
+// $gradient-grey-dark-h: linear-gradient(40deg, #b8b8b8, #909090);
+// $gradient-purple: linear-gradient(to bottom, #939adb, #5c65b4);
+// $gradient-purple-h: linear-gradient(to bottom, darken(#939adb, 5%), darken(#5c65b4, 5%));
+
+//頁籤
+// $gradient-white-grey: linear-gradient(#fcfcfc, #f5f5f5);
+// $gradient-white-grey-h: linear-gradient(#fcfcfc, #eeeeee);
+// $gradient-teal: linear-gradient(#4bb8b8, #2ca5a1);
+// $gradient-teal-h: linear-gradient(darken(#4bb6cc, 5%), darken(#2c9bb2, 5%));
+// $gradient-tab: linear-gradient(#ffffff, #e1f6f5);
+// $gradient-tab-h: linear-gradient(#ffffff, #cff8f6);
+
+// Rounded
+// $r: 10px;
+// $rounded: $r;
+// $rounded-t: $r $r 0 0;
+// $rounded-b: 0 0 $r $r;
+// $rounded-l: $r 0 0 $r;
+// $rounded-r: 0 $r $r 0;
+// $rounded-sm: calc($r/2);
+// $rounded-t-sm: $r/2 $r/2 0 0;
+// $rounded-b-sm: 0 0 $r/2 $r/2;
+// $rounded-l-sm: $r/2 0 0 $r/2;
+// $rounded-r-sm: 0 $r/2 $r/2 0;
+// $rounded-lg: $r * 2;
+// $rounded-t-lg: $r * 2 $r * 2 0 0;
+// $rounded-b-lg: 0 0 $r * 2 $r * 2;
+// $rounded-l-lg: $r * 2 0 0 $r * 2;
+// $rounded-r-lg: 0 $r * 2 $r * 2 0;
+// $rounded-pill: 100vmax;
+
+// Shadow
+$shadow: 0 3px 6px rgba(black, 0.2);
+
+//font
+$f-12: 12px;
+$f-13: 13px;
+$f-14: 14px;
+$f-15: 15px;
+$f-16: 16px;
+$f-17: 17px;
+$f-18: 18px;
+$f-20: 20px;
+$f-22: 22px;
+$f-24: 24px;
+$f-26: 26px;
+$f-28: 28px;
+$f-30: 30px;
+$f-32: 32px;
+$f-36: 36px;
+
+//color
+$primary-color: #F97F04;
+$deep-grey-color: #575757;
+$light-grey-color: #cccccc;
+$middle-grey-color: #868686;
+$word-grey-color:#6B6B6B;
+$word-lightGrey-color:#c2c2c2;
+.color-o {
+    color: $primary-color;
+}

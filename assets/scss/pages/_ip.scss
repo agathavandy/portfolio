@@ -1,0 +1,90 @@
+.ip-area {
+    .section {
+        /* 瀑布流容器：桌機一列 4 張 */
+        .waterfall {
+            //   max-width: 1600px;
+            width: 100%;
+            margin: 0 auto;
+            // column-count: 4;排列邏輯是「先往下排，再換到下一欄」
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px 24px;
+            column-gap: 24px;
+        }
+
+        /* 每張 card 都是 a 標籤 */
+        .card {
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 28px;
+            text-decoration: none;
+            color: inherit;
+            break-inside: avoid;
+            background-color: transparent;
+            border: 0;
+            transition: transform 0.3s ease;
+            &:hover {
+                .img-box img {
+                    transform: scale(1.15);
+                }
+                .card-content h3 {
+                    color: #333;
+                }
+            }
+            .img-box {
+                overflow: hidden;
+                /*       border-radius: 16px; */
+                // margin-bottom: 14px;
+                img {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                    transition: transform 0.45s ease;
+                }
+            }
+            .card-content {
+                padding: 0 2px;
+                h3 {
+                    padding: 10px 10px 0;
+                    font-size: 16px;
+                    color: #333;
+                }
+                p {
+                    font-size: 14px;
+                    padding: 0 10px;
+                    color: rgb(103, 103, 103);
+                }
+            }
+
+        }
+    }
+
+}
+
+/* 平板：一列 2 張 */
+@media (max-width: 900px) {
+    .ip-area .section{
+        .waterfall {
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        .page-title h1 {
+            font-size: 30px;
+        }
+    }
+
+}
+
+/* 手機：一列 1 張 */
+@media (max-width: 600px) {
+    .ip-area {
+        .waterfall {
+            column-count: 1;
+        }
+
+        .page-title h1 {
+            font-size: 26px;
+        }
+    }
+
+}
