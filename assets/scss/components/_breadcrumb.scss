@@ -1,0 +1,11 @@
+// .breadcrumb-item + .breadcrumb-item::before {
+//   content: "";
+// }
+.breadcrumb {
+  font-size: 14px;
+  color: $dark;
+  letter-spacing: 1px;
+}
+.breadcrumb-item.active{
+  color:$primary-color;
+}

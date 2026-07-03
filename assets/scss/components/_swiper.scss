@@ -1,0 +1,449 @@
+//左右導航
+.swiper_1 {
+    overflow: visible;
+    height: auto;
+    .swiper-wrapper {
+        position: relative;
+        // border: 1px solid rgb(22, 26, 255);
+        .swiper-slide {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            display: block;
+            overflow: hidden;
+            // border: 1px solid red;
+            display: flex;
+            align-items: center;
+            transition: opacity 0.7s ease;
+            z-index: 1;
+            &.video_1 {
+                display: none;
+            }
+            .pic_link {
+                display: block;
+                .pic {
+                    img {
+                        opacity: 0;
+                        transform: scale(1.15);
+                        transition: all 0.6s;
+                    }
+                }
+                .text_area {
+                    position: absolute;
+                    top: calc(50% - 120px);
+                    // border: 1px solid red;
+                    color: white;
+                    display: flex;
+                    flex-direction: column;
+                    left: 13%;
+                    color: $white;
+                    opacity: 0;
+                    transform: translateY(25px);
+                    transition: all 0.6s;
+                    transition-delay: 0.2s;
+                    background-color: rgba(0, 0, 0, 0.3);
+                    padding: 20px;
+                    .text_title {
+                        color: $primary-color;
+                        font-size: $f-32;
+                        font-weight: 500;
+                        line-height: 40px;
+                        margin-bottom: 10px;
+                    }
+                    .en_title {
+                        font-size: $f-14;
+
+                    }
+                    .sub_title {
+                        font-size: $f-20;
+                        margin-top: 10px;
+                    }
+                    .text_content {
+                        color: $white;
+                        font-size: $f-15;
+                        margin-top: 10px;
+                        letter-spacing: 1px;
+                        opacity: 0.8;
+                    }
+
+                }
+            }
+            &.swiper-slide-active {
+                .text_area {
+                    opacity: 1;
+                    transform: translateY(0px)!important;
+                }
+                .pic_link {
+                    img {
+                        opacity: 1!important;
+                        transform: scale(1)!important;
+                    }
+                }
+
+            }
+        }
+    }
+    .swiper1_box {
+        .swiper-pagination {
+            position: absolute;
+            top: 12px;
+            // border: 1px solid red;
+            display: inline-block;
+            text-align: end;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            color: white;
+            padding: 2px 20px;
+            line-height: 26px;
+            letter-spacing: 4px;
+        }
+        .swiper_btn {
+            position: absolute!important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 0;
+            color: $dark;
+            background-color: #4A4A4A!important;
+            z-index: 2;
+            top: auto;
+            bottom: -20px;
+            opacity: 1!important;
+            box-shadow: $shadow;
+        }
+        .swiper-navigation-icon {
+            display: none;
+        }
+        .swiper-button-next,
+        .swiper-button-prev {
+            top: calc(50% - 20px);
+            border: 0;
+            &:after {
+                display: flex;
+                font-size: 16px;
+                font-weight: 500;
+                display: inline-block;
+                position: relative;
+                color: #FFFFFF;
+            }
+        }
+        .swiper-button-prev {
+            left: 40px;
+
+        }
+        .swiper-button-next {
+            right: 40px;
+
+        }
+    }
+    // .swiper1_box,
+    // .swiper_1 {
+    //     position: relative;
+    //     z-index: 0;
+    // }
+
+}
+// swiper_3輪播
+.swiper_3 {
+    // border: 1px solid red;
+    width: 100%;
+    .swiper-wrapper {
+        // left: -40px;
+        display: flex;
+        align-items: start;
+        top: 30px;
+        .swiper-slide {
+            display: flex;
+            flex-direction: column;
+            flex: 0 0 auto;
+            width: 210px!important; //交給 Swiper 控制 *
+            height: 210px;
+
+            &:hover {
+
+                .pic img {
+                    transform: scale(1.2);
+                }
+            }
+
+            .pic {
+                height: auto;
+                border-radius: 5px 5px 0 0!important;
+                overflow: hidden;
+                img {
+                    transition: all 0.3s;
+                }
+            }
+
+            margin-right: 0; //交給 Swiper 控制 *
+
+            flex: 0 0 auto; //交給 Swiper 控制 * 
+            background-color: white;
+            border-radius: 5px;
+            .slide_title {
+                font-size: $f-16;
+                padding: 10px;
+            }
+
+        }
+
+    }
+    //分頁圓點
+    .swiper-pagination {
+        bottom: 120px;
+        right: 0;
+        position: absolute;
+        // border: 1px solid blue;
+        width: 100%;
+        // height: 20px;
+        border-radius: 50px;
+        display: flex!important;
+        background-color: transparent;
+        align-items: center;
+        justify-content: end;
+        .swiper-pagination-bullet {
+            width: 8px;
+            height: 8px;
+            background-color: rgb(243, 243, 243)!important;
+            opacity: 0.5;
+        }
+        .swiper-pagination-bullet-active {
+            width: 20px;
+            border-radius: 5px;
+            height: 5px;
+            background-color: $primary-color!important;
+        }
+    }
+    .swiper3_box {
+        position: relative;
+        display: flex;
+        // width: fit-content!important;
+        // border: 1px solid rgb(36, 233, 10);
+        bottom: 130px;
+        left: 10px;
+        z-index: 1;
+        .swiper_btn {
+            position: absolute!important;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #6B6B6B;
+            color: #FFFFFF;
+            border: 0;
+            border-radius: 0;
+            text-align: center;
+            transition: all 0.3s;
+            .swiper-navigation-icon {
+                display: none;
+            }
+            &.swiper-button-prev {
+                left: 0!important;
+                background-color: $primary-color;
+            }
+            &.swiper-button-next {
+                left: 40px!important;
+            }
+            &.swiper-button-next {
+                transition: all 0.3s;
+                &.active,
+                &:hover {
+                    background-color: $primary-color;
+                }
+            }
+
+            &:after {
+                display: flex;
+                font-size: 16px;
+                font-weight: 500;
+                display: inline-block;
+                position: relative;
+            }
+
+        }
+        .btn_more {
+            position: relative;
+            display: inline-flex;
+            padding: 5px 35px;
+            background-color: transparent;
+            color: white;
+            -webkit-transition: all 0.3s;
+            transition: all 0.3s;
+            border: 1px solid rgb(226, 226, 226);
+            z-index: 3;
+            top: -8px;
+            left: 90px;
+            &:active,
+            &:hover {
+                background-color: rgb(228, 228, 228);
+                color: black;
+            }
+        }
+
+    }
+
+}
+
+//尺寸
+//width:1200px
+@include xl-width() {
+    // .swiper_3 {
+    //     .swiper3_box {
+    //         // bottom: 30px;
+    //     }
+    //     .swiper-pagination {
+    //         bottom: 0;
+    //     }
+    // }
+    .landing .page-container .transition-body .main_content .video_area .page-width .video_list .new_video {
+        // width: 70%;
+        flex: 1 1 60%;
+    }
+    .swiper_3 {
+        flex: 1 1 40%;
+        min-width: 360px;
+    }
+}
+//width:992px
+@include lg-width() {
+    .landing .page-container .transition-body .main_content .video_area .page-width {
+        .video_title .word_content {
+            width: 100%!important;
+        }
+        .video_list {
+            .new_video {
+                margin-right: 0 !important;
+                display: none;
+            }
+            .swiper_3 {
+                flex: 1 1 100%;
+                padding-bottom: 25px;
+                .swiper-wrapper {
+                    top: 0;
+
+                    .swiper-slide {
+                        width: 190px !important;
+                        &.video_1 {
+                            display: flex;
+                        }
+                    }
+
+                }
+                .swiper-pagination {
+                    bottom: 18px;
+                }
+                .swiper3_box {
+                    bottom: 8px;
+                    .btn_more {
+                        top: -7px;
+                    }
+                }
+            }
+        }
+
+    }
+    .swiper_1 {
+        overflow: hidden; 
+        .swiper-wrapper .swiper-slide {
+            width: 100% !important; 
+            .pic_link .text_area {
+                .text_title {
+                    font-size: $f-24;
+                }
+                .en_title {
+                    font-size: $f-15;
+                }
+                .sub_title {
+                    font-size: $f-16;
+                }
+                .text_content {
+                    font-size: $f-15;
+                }
+            }
+
+        }
+        .swiper_btn {
+            &.swiper-button-next {
+                right: 0;
+                top: 50%;
+            }
+            &.swiper-button-prev {
+                left: 0;
+                top: 50%;
+            }
+
+        }
+    }
+
+}
+//width:576px
+@include sm-width() {
+    .landing .page-container .transition-body {
+        .main_content .video_area .page-width {
+            .video_list {
+
+                .swiper_3 {
+                    flex: 1 1 100%;
+                }
+            }
+            .video_list .swiper_3 .swiper-pagination {
+                display: none!important;
+            }
+
+        }
+        .banner_area {
+
+            .swiper_1 {
+                .swiper-wrapper .swiper-slide {
+                    .pic_link .text_area {
+                        top: calc(50% - 66px);
+                        background-color: rgba(0, 0, 0, 0.5);
+                        padding: 5px;
+                        .text_title {
+                            font-size: $f-22;
+                            margin-bottom: 0;
+                        }
+                        .en_title {
+                            font-size: $f-12;
+                        }
+                        .sub_title {
+                            font-size: $f-16;
+                        }
+                        .text_content {
+                            display: none;
+                        }
+                    }
+
+                }
+                //分頁
+                .swiper-pagination {
+                    font-size: $f-13;
+                }
+                //左右切換
+                .swiper_btn {
+                    &.swiper-button-next,
+                    &.swiper-button-prev {
+                        top: 50%;
+                        // height: 100px;
+                        width: 30px;
+                        height: 30px;
+                    }
+                    // &.swiper-button-next {
+                    //     right: 0;
+
+                    // }
+                    // &.swiper-button-prev {
+                    //     left: 0;
+                    // }
+
+                }
+            }
+        }
+    }
+
+}

@@ -1,0 +1,28 @@
+// @keyframes moveUpDown {
+//   0% {
+//     transform: translateY(0);
+//   }
+
+//   25% {
+//     transform: translateY(-5px);
+//   }
+
+//   50% {
+//     transform: translateY(0px);
+//   }
+
+//   75% {
+//     transform: translateY(5px);
+//   }
+
+//   100% {
+//     transform: translateY(0px);
+//   }
+// }
+// 全域download網頁會以淡入方式進來
+[data-transitions=true].loaded .transition-body{
+  animation: fade-in .8s ease forwards; 
+}
+[data-transitions=true] .transition-body{
+  opacity: 0;
+}

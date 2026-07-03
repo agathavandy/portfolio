@@ -1,0 +1,123 @@
+.page_about,
+.page_encyclopedia,
+.page_news,
+.page_news_inside,
+.page_product,
+.page_product_inside,
+.page_contact,
+.page_video {
+    .top_kv {
+        position: relative;
+        display: flex;
+        overflow: hidden;
+        align-items: center;
+        margin-top: 80px;
+        .box {
+            position: absolute;
+            width: 44%;
+            height: 110px;
+            clip-path: polygon(5% 75%, 100% 75%, 100% 100%, 0% 100%);
+            background-color: #FFFFFF;
+            right: 0;
+            bottom: -2px;
+        }
+        .word_area {
+            display: flex;
+            flex-direction: column;
+            // border:1px solid red;
+            position: absolute;
+            font-size: $f-16;
+            color: $light-grey-color;
+            right: 25%;
+            // top:60px;
+            .title_content {
+                position: relative;
+                font-size: $f-16;
+                left: 33px;
+            }
+            .title_en {
+                font-size: $f-36;
+                font-weight: 600;
+                display: flex;
+                align-items: center;
+                line-height: 34px;
+
+                &::before {
+                    content: "";
+                    display: flex;
+                    width: 20px;
+                    height: 1px;
+                    margin-right: 10px;
+                    background-color: $light-grey-color;
+                }
+            }
+            .title_ch {
+                font-size: $f-18;
+                color: $primary-color;
+                text-align: right;
+            }
+        }
+    }
+}
+
+//1200
+@include xl-width() {
+  .top_kv {
+    .box{
+        display: none;
+    }
+  } 
+}
+
+//992
+@include lg-width() {
+    .page_about,
+    .page_encyclopedia,
+    .page_news,
+    .page_news_inside,
+    .page_product,
+    .page_product_inside,
+    .page_contact,
+    .page_video {
+        .top_kv {
+            .word_area {
+                .title_content {
+                font-size: $f-15;
+            }
+                .title_en {
+                    font-size: $f-28;
+                }
+
+            }
+        }
+    }
+
+}
+
+//576
+@include sm-width() {
+    .page_about,
+    .page_encyclopedia,
+    .page_news,
+    .page_news_inside,
+    .page_product,
+    .page_product_inside,
+    .page_contact,
+    .page_video {
+        .top_kv {
+            .word_area {
+                right: 8%;
+                .title_en {
+                    font-size: $f-20;
+                    line-height: 20px;
+                }
+                .title_ch {
+                    font-size: $f-15;
+                }
+
+            }
+
+        }
+    }
+
+}
